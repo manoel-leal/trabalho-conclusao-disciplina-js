@@ -1,0 +1,24 @@
+{
+  "name": "trabalho-conclusao-disciplina",
+  "version": "1.0.0",
+  "description": "Trabalho de conclusão da disciplina Programação para Automação de Testes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manoel-leal/trabalho-conclusao-disciplina-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/manoel-leal/trabalho-conclusao-disciplina-js/issues"
+  },
+  "homepage": "https://github.com/manoel-leal/trabalho-conclusao-disciplina-js#readme",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
